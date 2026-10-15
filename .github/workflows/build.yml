@@ -2,7 +2,11 @@ name: Build APK
 
 on:
   push:
+    branches: [main]
   workflow_dispatch:
+
+permissions:
+  contents: write
 
 jobs:
   build:
@@ -25,10 +29,15 @@ jobs:
       - name: Ekstrak proyek
         run: unzip -q mypocket-app.zip
 
+      - name: Ganti nama paket
+        run: sed -i 's/com.mypocket.app/com.dimyati.mypocketnotif/' mypocket-app/capacitor.config.json
+
       - name: Build APK
         run: cd mypocket-app && node tools/build.mjs
 
-      - uses: actions/upload-artifact@v4
+      - name: Terbitkan Release
+        uses: softprops/action-gh-release@v2
         with:
-          name: MyPocket-APK
-          path: mypocket-app/MyPocket.apk
+          tag_name: v${{ github.run_number }}
+          name: MyPocket v${{ github.run_number }}
+          files: mypocket-app/MyPocket.apk
