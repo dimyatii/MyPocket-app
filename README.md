@@ -44,45 +44,6 @@ Tunggu sampai selesai, lalu tekan **Buka**. Saat aplikasi meminta izin notifikas
 > 💡 **Muncul peringatan "aplikasi berbahaya" atau Play Protect?**
 > Tenang, ini hal biasa. Peringatan itu muncul karena aplikasi dipasang langsung dari sini, bukan dari Play Store. Pilih **Tetap instal**.
 
----
-
-## ❓ Pertanyaan yang sering ditanyakan
-
-<details>
-<summary><b>Notifikasi tidak muncul saat aplikasi ditutup. Kenapa?</b></summary>
-
-Beberapa HP (Xiaomi, Oppo, Vivo, Realme, Samsung) sering mematikan aplikasi di latar belakang. Caranya:
-1. Buka **Pengaturan → Aplikasi → MyPocket**.
-2. Buka **Baterai**, lalu pilih **Tanpa pembatasan**.
-3. Pastikan **Notifikasi** untuk MyPocket menyala.
-4. Pastikan HP tidak dalam mode **Jangan ganggu**.
-</details>
-
-<details>
-<summary><b>Muncul tulisan "Aplikasi tidak terinstal"</b></summary>
-
-Kemungkinan Anda sudah punya MyPocket versi lama. Hapus dulu versi lama, lalu pasang lagi. Catatan: data di versi lama ikut terhapus.
-</details>
-
-<details>
-<summary><b>Alarm tidak ada suaranya</b></summary>
-
-Pastikan kotak **"Bunyikan suara alarm saat tenggat"** dicentang saat membuat tugas, dan volume notifikasi HP tidak dalam keadaan nol.
-</details>
-
-<details>
-<summary><b>Apakah data saya aman?</b></summary>
-
-Catatan tugas dan keuangan disimpan **hanya di HP Anda**, tidak dikirim ke server. Karena itu, kalau aplikasi dihapus atau datanya dibersihkan, catatan ikut hilang.
-</details>
-
-<details>
-<summary><b>Bagaimana cara memperbarui ke versi baru?</b></summary>
-
-Kembali ke halaman ini, unduh lagi `MyPocket.apk`, lalu pasang seperti biasa.
-</details>
-
----
 
 ## 💬 Ada kendala atau saran?
 
@@ -90,6 +51,6 @@ Tekan tab **Issues** di bagian atas halaman ini, lalu **New issue**. Atau hubung
 
 <div align="center">
 
-Dibuat dengan 💛 oleh NAMA-ANDA
+Developed by Dimyatii
 
 </div>
